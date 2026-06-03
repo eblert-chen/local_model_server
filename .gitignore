@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+*.egg
+
+# Logs
+*.log
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model weights / checkpoints (large files)
+*.safetensors
+*.bin
+*.ckpt
+*.pth
+*.pt
+*.onnx
+
+# Test outputs
+test_output/
+*.png
+*.jpg
+*.jpeg
